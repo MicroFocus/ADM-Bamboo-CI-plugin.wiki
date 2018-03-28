@@ -1,4 +1,3 @@
-# Performance Center Bamboo Plugin
 The Bamboo plugin enables you to run tests as part of your CI/CD process.
 ## Install and deploy the Bamboo plugin
 1. Verify that your Bamboo server is up and running. For details, see the [Bamboo Help](https://confluence.atlassian.com/bamboo/bamboo-documentation-home-289276551.html).
