@@ -34,5 +34,9 @@ Example: If the Performance Center server URL is http://MY_SERVER/loadtest, ente
 * **Use VUDs** - Choose whether to use VUDs licenses.
 * **Set step status according to SLA** - Choose whether to consider the SLA status for determining the build-step status. If you do not enable this option, the build-step will be labeled as "Passed" as long as no failures occurred.
 
+See also:
+* Blog: [Performance Center and Continuous integration using Atlassian's Bamboo](https://community.softwaregrp.com/t5/LoadRunner-and-Performance/Performance-Center-and-Continuous-integration-using-Atlassian-s/ba-p/1639001)
+
+
 
 
