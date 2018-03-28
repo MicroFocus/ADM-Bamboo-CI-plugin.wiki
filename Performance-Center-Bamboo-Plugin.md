@@ -21,7 +21,7 @@ Example: If the Performance Center server URL is http://MY_SERVER/loadtest, ente
 * **PC Project** - Enter the name of the Performance Center project.
 * **Test ID** - Enter the Test ID. You can get the ID from **Performance Center > Test Management > Test Lab > Performance Test Set view**. If the column is not visible, you can select it by clicking the **Select Columns** button.
 * **Test Instance ID** - Select an option for adding the Test Instance ID:
-1. **Automatically select existing or create new if none exists (Performance Center 12.55 or later)**. If you select this option, Performance Center creates a test instance or locates the existing test instance.
+* * **Automatically select existing or create new if none exists (Performance Center 12.55 or later)**. If you select this option, Performance Center creates a test instance or locates the existing test instance.
 2. **Manual selection.** Enter the Test Instance ID (available from **Performance Center > Test Management > Test Lab > Performance Test Set view**).
 * **Local Proxy** - Choose whether to use a Local Proxy. If you use one, enter the user name and password.
 * **Post Run Action** - Choose a Post Run Action: **Collate Results**, **Collate and Analyze**, or **Do Not Collate**.
