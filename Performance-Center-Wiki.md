@@ -27,7 +27,7 @@ Example: If the Performance Center server URL is http://MY_SERVER/loadtest, ente
 * **Local Proxy** - Choose whether to use a Local Proxy. If you use one, enter the user name and password.
 * **Post Run Action** - Choose a Post Run Action: **Collate Results**, **Collate and Analyze**, or **Do Not Collate**.
 * **Trending** - Select a trend report option:
-1.** Do Not Trend**. No trend report is created.
+1. **Do Not Trend**. No trend report is created.
 2. **Use trend report associated with the test (Performance Center 12.55 or later)**. If Auto Trending is selected in the Load Test, select this option to automatically publish trend results.
 3. **Add run to trend report with ID**. If you select this option, enter the trend report ID (supported for version 12.53 or later).
 * **Timeslot Duration** - Enter a duration for the Ad-Hoc timeslot. The minimum time is 30 minutes.
