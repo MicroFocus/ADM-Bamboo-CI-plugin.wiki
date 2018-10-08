@@ -24,6 +24,7 @@ opens enabling you to select the location of the .jar file for the add-on.
     2. In the Upload Add-on window, in the <b>From my computer section</b>, do one of the following:
         * Click the <b>Browse</b> button and navigate to the location of your .jar file.
         * Enter the URL of your .jar file.
+
             > <b>Note:</b> This URL must be an absolute URL.
     3. Click <b>Upload.</b> Bamboo uploads and displays the installation progress in the Administration
 window.
@@ -35,10 +36,11 @@ After you successfully install the add-on, UFT-related tasks are available in th
     1. From the main Bamboo page (Build Dashboard), in the upper right corner of the window, click
 the <b>Administration</b> button and select Agents. The <b>Agents</b> list is displayed.
     2. From the right column of the Agents list, click the <b>Server capabilities</b> link. The list of currently
-active server capabilities is displayed.
+active server capabilities are displayed.
     3. From the right side of the server capabilities list, click the <b>Detect server capabilities</b> button.
-The server pauses for a moment, and detects the ability to work with UFT. When the detection
+The server pauses for a moment and detects the ability to work with UFT. When the detection
 is finished, UFT should be displayed in the list of executables:
+
         > <b>Note:</b> UFT is displayed in the list of executables only if UFT is installed on the server
   machine.
   
@@ -62,11 +64,12 @@ This topic includes:
 
     |<b>Task description (optional)</b>|A description to understand the purpose of the task.|
     |---------------------------|----------------------------------------------------|
-    |<b>Tests</b>|The tests, test batch file, or folder containing tests to run. Each line in this field should contain the path to a test, test batch file(.MTB file name), or folder on the machine where the tests are to be run.You can enter multiple tests as needed.|
+    |<b>Tests</b>|The tests, test batch file, or folder containing tests to run. Each line in this field should contain the path to a test, test batch file(.MTB file name), or folder on the machine where the tests are to be run. You can enter multiple tests as needed.|
     |<b>Timeout</b>|The amount of time (in seconds) to wait if there is a problem opening or running the test. If the field is left blank, there is no timeout.|
     |<b>Archive and publish test results</b>| Instructs the server what to do with the test results after the test run is complete. Select one of the following: <ul><li><b>Always archive test reports.</b> Saves all test results, both for passed and failed tests.</li><li><b>Do not archive test reports:</b> No test results are saved, regardless of the test status.</li><li><b>Archive test reports for failed tests:</b> Only results for failed tests are saved.</li></ul>|
 4. If you are running tests via Mobile Center (supported from Mobile Center versions 1.50), set up the
     integration as described in [Set up server builds with Mobile Center](#set-up-server-builds-with-mobile-center).
+
     > <b>Note:</b> If you need to use the Mobile Center wizard to select devices, apps, and test options, Mobile Center version 2.0 is required. For details, see [Run the Mobile Center Wizard](#run-the-mobile-center-wizard)
 
 5. Save the configuration.
@@ -85,8 +88,8 @@ This topic includes:
    2. Unzip and open the run results file, then do one of the following options:
         * Open the <b>run_results.html</b> file to view the run results.
         * In the Run Results Viewer select and open the <b>Results.xml</b> file.
-   If you added multiple test tasks, the different tasks are differentiated by their 3-digit ID at the
-   beginning of the task. You can see these when you view the artifacts in the Artifacts tab. For
+   If you added multiple test tasks, the different tasks are differentiated by their 3-digit ID at the beginning
+ of the task. You can see these when you view the artifacts in the Artifacts tab. For
    example:
 
 ### Run UFT tests from ALM
@@ -186,18 +189,18 @@ reservation, or see device information. For details, see View and Manage Devices
 6. Click the <b>Apps</b> tab to view the available apps. Select one or more apps. If the app you want to test is
 not visible, make sure your filter is not hiding it. You can also add new apps with the <b>Upload app</b>
 button.
-> Tip: It is best to upload at least one app manually, as described in [Upload Mobile Center
+    > Tip: It is best to upload at least one app manually, as described in [Upload Mobile Center
   apps](#upload-mobile-center-apps) on the next page.
   
 ### Upload Mobile Center apps
 To select apps to run during your test, you can upload the app package files directly to the Mobile
 Center server, instead of using the wizard.
-1. Copy the app package files, for example a file with an .apk extension, to the Bamboo server
+1. Copy the app package files, for example, a file with an .apk extension, to the Bamboo server
 machine.
 2. Set up your Bamboo build for Mobile Center integration as described in [Configure the Mobile
 Center server settings](#configure-the-mobile-center-server-settings).
 3. On the <b>Tests</b> pane of the <b>Tasks type</b> page, click the <b>Mobile Center Application Upload</b> task.
-4. For each application you want to add, specify the full path of the app package file on the Bamboo
+4. For each application, you want to add, specify the full path of the app package file on the Bamboo
 server.
 5. Save the configuration.
 
@@ -209,12 +212,14 @@ server.
 4. Enter the ALM login credentials for the ALM server, including:
     * ALM server
     * User name
+
     > <b>Note:</b> Ensure that the ALM user specified in this task has the correct permissions to
       open and run the UFT tests. For details on permissions, see the Application Lifecycle
       Management Administrator Guide.
       * Password
       * Domain in which the project containing the tests is saved
       * Project in which the tests are saved
+
       > <b>Note:</b> The selected project should be enabled for Server Side Execution of UFT tests.
         For details on Server Side Execution, see the Application Lifecycle Management
         User Guide.
@@ -246,7 +251,7 @@ details for troubleshooting and limitations:
 * In the Security and Permission options for the server, you must clear the <b>Enable XSRF protection
 option</b> before running tests on your Bamboo server.
 * If you are using the<b> ALM Lab Management Environment Preparation Configuration</b> task, the
-ALM server should be accessible from server machine.
+ALM server should be accessible from the server machine.
 * <b>When using the ALM Execution task:</b>
     * If you receive an error the first time you run a test with this task, you need to install the TD
 connectivity tool. The link to install this tool can be found in the build log.
